@@ -1,7 +1,7 @@
-/// ADD IMPORT NECESSARY FILES
+/// ADD IMPORT NECESSARY FILES 
+/// calling react from react
 import React from "react";
 import { assets } from "../assets/assets";
-
 const Footer = () => {
   return (
     <div className="container px-4 2xl:px-20 mx-auto flex items-center justify-between gap-4 py-3 mt-20">
