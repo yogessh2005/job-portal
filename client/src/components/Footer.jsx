@@ -1,5 +1,5 @@
 /// ADD IMPORT NECESSARY FILES 
-/// calling react from react
+/// calling react
 import React from "react";
 import { assets } from "../assets/assets";
 const Footer = () => {
